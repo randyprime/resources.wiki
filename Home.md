@@ -1,5 +1,5 @@
 A collection of resources/tools I've come across over the years to aid in building rock-solid programs from scratch.
-Suggestions are very much appreciated!
+Suggestions are very much appreciated! (just open an issue)
 
 [Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)
 
