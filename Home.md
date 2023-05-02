@@ -12,6 +12,7 @@ great for searching for specific topics / problems & a solid intro to doing thin
 [Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a godsend for anything not found in `how_to`
 
 ## audio programming
+[Lessons Learned from a Decade of Audio Programming](https://www.youtube.com/watch?v=Vjm--AqG04Y) - banger  
 https://tek256.com/posts/game-audio/  
 intro to sound programming - https://guide.handmadehero.org/code/day007/#1004  
 intro to sound mixing - https://guide.handmadehero.org/code/day139/ and the following days seem to be helpful
