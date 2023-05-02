@@ -3,12 +3,13 @@ Suggestions are very much appreciated! (just open an issue)
 
 [Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)
 
-[Jai Community](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a godsend for anything not found in `how_to`
-
 [Handmade hero episode guide](https://hero.handmade.network/episode/code)  
 great for searching for specific topics / problems & a solid intro to doing things from scratch
 
 [Ryan's Substack](https://www.rfleury.com/) an absolute gold-mine
+
+## Jai Programming
+[Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a godsend for anything not found in `how_to`
 
 ## audio programming
 https://tek256.com/posts/game-audio/  
