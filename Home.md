@@ -3,7 +3,7 @@ Suggestions are very much appreciated! (just open an issue)
 
 [Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)
 
-[Jai resources](https://github.com/Jai-Community/Jai-Community-Library/wiki)
+[Jai Community](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a godsend for anything not found in `how_to`
 
 [Handmade hero episode guide](https://hero.handmade.network/episode/code)  
 great for searching for specific topics / problems & a solid intro to doing things from scratch
