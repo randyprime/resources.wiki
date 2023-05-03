@@ -13,6 +13,9 @@ great for searching for specific topics / problems & a solid intro to doing thin
 
 ## audio programming
 [Lessons Learned from a Decade of Audio Programming](https://www.youtube.com/watch?v=Vjm--AqG04Y) is a banger  
-https://tek256.com/posts/game-audio/ - solid overview of some of the terms, relating to game dev  
-intro to sound programming - https://guide.handmadehero.org/code/day007/#1004  
-intro to sound mixing - https://guide.handmadehero.org/code/day139/ and the following days seem to be helpful
+
+[Introduction to Sound Mixing](https://guide.handmadehero.org/code/day139/)  
+[@ -](https://guide.handmadehero.org/code/day139/#1834) mixing sounds together, clipping, modulation & interpolation, pitch  
+implementation is in the following days [here](https://guide.handmadehero.org/code/) (from day 139)
+
+https://tek256.com/posts/game-audio/ - decent overview of some of the terms wrt game dev  
