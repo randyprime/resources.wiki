@@ -9,7 +9,8 @@ great for searching for specific topics / problems & a solid intro to doing thin
 [Ryan's Substack](https://www.rfleury.com/) an absolute gold-mine
 
 ## Jai Programming
-[Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a godsend for anything not found in `how_to`
+[The Way to Jai](https://github.com/Ivo-Balbaert/The_Way_to_Jai) - great starting point  
+[Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
 
 ## audio programming
 [Lessons Learned from a Decade of Audio Programming](https://www.youtube.com/watch?v=Vjm--AqG04Y) is a banger  
