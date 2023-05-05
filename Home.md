@@ -20,3 +20,6 @@ great for searching for specific topics / problems & a solid intro to doing thin
 implementation is in the following days [here](https://guide.handmadehero.org/code/) (from day 139)
 
 https://tek256.com/posts/game-audio/ - decent overview of some of the terms wrt game dev  
+
+## dump
+[Introduction to Multithreading](https://guide.handmadehero.org/code/day122)
