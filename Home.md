@@ -12,6 +12,18 @@ great for searching for specific topics / problems & a solid intro to doing thin
 [The Way to Jai](https://github.com/Ivo-Balbaert/The_Way_to_Jai) - great starting point  
 [Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
 
+## graphics programming
+https://learnopengl.com/ - especially for the coordinate systems / transformation matrix explanations  
+
+d3d11 specific:  
+http://www.directxtutorial.com/Lesson.aspx?lessonid=11-4-1 (solid fundamentals)  
+https://graphicsprogramming.github.io/learnd3d11/ (might find something useful in here?)  
+[basic setup example using the C API](https://gist.github.com/mmozeiko/5e727f845db182d468a34d524508ad5f#file-win32_d3d11-c-L4)  
+[Minimal D3D11](https://gist.github.com/d7samurai/261c69490cce0620d0bfc93003cd1052)  
+https://github.com/Microsoft/DirectXTK/wiki/Getting-Started - good for examples on the more advanced stuff (ignore the C++ cringe)  
+[Shader examples](https://github.com/Microsoft/DirectXTK/tree/main/Src/Shaders)  
+[HLSL reference](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference)  
+
 ## audio programming
 [Lessons Learned from a Decade of Audio Programming](https://www.youtube.com/watch?v=Vjm--AqG04Y) is a banger  
 
