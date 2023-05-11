@@ -60,3 +60,6 @@ Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/m
 
 ## dump
 [Introduction to Multithreading](https://guide.handmadehero.org/code/day122)
+
+linked list stuff - https://fgiesen.wordpress.com/2010/09/27/data-structures-and-invariants/  
+cycle detection - https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_tortoise_and_hare  
