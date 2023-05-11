@@ -1,16 +1,16 @@
 A collection of resources/tools I've come across over the years to aid in building games from scratch.
 Suggestions are very much appreciated! (just open an issue)
 
-[Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)
+If you ever want to find something specific, this is usually the first place I search - [Handmade hero episode guide](https://hero.handmade.network/episode/code)  
 
-[Handmade hero episode guide](https://hero.handmade.network/episode/code)  
-great for searching for specific topics / problems & a solid intro to doing things from scratch
+## Libraries
+[Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)  
 
 ## Ryan Fleury
 Ryan deserves his own section because he's an absolute unit of a man who has taught me many invaluable lessons over the years (and still continues to).  
 [His Substack](https://www.rfleury.com/) is a gold-mine.  
 [UI Series](https://www.rfleury.com/p/ui-series-table-of-contents)  
-[Confronting combinatorics](https://www.rfleury.com/i/54162175/confronting-combinatorics) - brilliant way of encoding behaviour  
+[Confronting combinatorics](https://www.rfleury.com/i/54162175/confronting-combinatorics) - flags vs switches  
 [Immediate mode texture API](https://www.rfleury.com/i/112467756/caching)  
 
 ## Jai Programming
