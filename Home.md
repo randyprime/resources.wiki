@@ -8,8 +8,9 @@ If you can't find it there, you could open up a help thread on the [Handmade Net
 
 Keep it simple ;)
 
-## Libraries
+## Misc
 [Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)  
+https://easings.net/ - easing functions cheat sheet  
 
 ## graphics programming
 https://learnopengl.com/ - especially for the coordinate systems / transformation matrix explanations  
