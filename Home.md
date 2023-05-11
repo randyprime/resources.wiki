@@ -1,7 +1,8 @@
 A collection of resources/tools I've come across over the years to aid in building games from scratch.
 Suggestions are very much appreciated! (just open an issue)
 
-If you ever want to find something specific, this is usually the first place I search - [Handmade hero episode guide](https://hero.handmade.network/episode/code)  
+If you ever want to find something specific that isn't here, this is usually the first place I search - [Handmade hero episode guide](https://hero.handmade.network/episode/code)  
+If you can't find it there, you could open up a help thread on the [Handmade Network Discord](https://handmade.network/)  
 
 ## Libraries
 [Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)  
