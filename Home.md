@@ -6,31 +6,6 @@ If you ever want to find something specific, this is usually the first place I s
 ## Libraries
 [Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)  
 
-## Memory Management
-A nice video clip to intro to the overall issue: https://hero.handmade.network/episode/code/day626/#4408  
-
-[Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)  
-[@](https://www.rfleury.com/i/70173682/arena-parameterization) good example of how arenas can be passed as parameters  
-[@](https://www.rfleury.com/i/70173682/composition-with-more-complex-allocators) great example of a growable entity allocator with a free list  
-[@](https://www.rfleury.com/i/70173682/frame-arenas) double buffer the frame arena  
-[@](https://www.rfleury.com/i/70173682/per-thread-scratch-arenas) per-thread scratch arenas  
-
-> "Learning how to work with arenas entirely revolutionized my experience with writing code in C. I almost never think about memory management, these days—it is not particularly more cumbersome than writing in a garbage-collected scripting language. Unlike such a language, however, I know where my memory is coming from, and when it’ll be “released”, and what that even means." - rjf
-
-Solid written overview - https://www.gingerbill.org/article/2019/02/01/memory-allocation-strategies-001/  
-Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/  
-
-## Ryan Fleury
-Ryan deserves his own section because he's an absolute unit of a man who has taught me many invaluable lessons over the years (and still continues to).  
-[His Substack](https://www.rfleury.com/) is a gold-mine.  
-[UI Series](https://www.rfleury.com/p/ui-series-table-of-contents)  
-[Confronting combinatorics](https://www.rfleury.com/i/54162175/confronting-combinatorics) - flags vs switches  
-[Immediate mode texture API](https://www.rfleury.com/i/112467756/caching)  
-
-## Jai Programming
-[The Way to Jai](https://github.com/Ivo-Balbaert/The_Way_to_Jai) - great starting point  
-[Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
-
 ## graphics programming
 https://learnopengl.com/ - especially for the coordinate systems / transformation matrix explanations  
 
@@ -51,6 +26,31 @@ https://github.com/Microsoft/DirectXTK/wiki/Getting-Started - good for examples 
 implementation is in the following days [here](https://guide.handmadehero.org/code/) (from day 139)
 
 https://tek256.com/posts/game-audio/ - decent overview of some of the terms wrt game dev  
+
+## Ryan Fleury
+Ryan deserves his own section because he's an absolute unit of a man who has taught me many invaluable lessons over the years (and still continues to).  
+[His Substack](https://www.rfleury.com/) is a gold-mine.  
+[UI Series](https://www.rfleury.com/p/ui-series-table-of-contents)  
+[Confronting combinatorics](https://www.rfleury.com/i/54162175/confronting-combinatorics) - flags vs switches  
+[Immediate mode texture API](https://www.rfleury.com/i/112467756/caching)  
+
+## Memory Management
+A nice video clip to intro to the overall issue: https://hero.handmade.network/episode/code/day626/#4408  
+
+[Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)  
+[@](https://www.rfleury.com/i/70173682/arena-parameterization) good example of how arenas can be passed as parameters  
+[@](https://www.rfleury.com/i/70173682/composition-with-more-complex-allocators) great example of a growable entity allocator with a free list  
+[@](https://www.rfleury.com/i/70173682/frame-arenas) double buffer the frame arena  
+[@](https://www.rfleury.com/i/70173682/per-thread-scratch-arenas) per-thread scratch arenas  
+
+> "Learning how to work with arenas entirely revolutionized my experience with writing code in C. I almost never think about memory management, these days—it is not particularly more cumbersome than writing in a garbage-collected scripting language. Unlike such a language, however, I know where my memory is coming from, and when it’ll be “released”, and what that even means." - rjf
+
+Solid written overview - https://www.gingerbill.org/article/2019/02/01/memory-allocation-strategies-001/  
+Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/  
+
+## Jai Programming
+[The Way to Jai](https://github.com/Ivo-Balbaert/The_Way_to_Jai) - great starting point  
+[Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
 
 ## dump
 [Introduction to Multithreading](https://guide.handmadehero.org/code/day122)
