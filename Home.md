@@ -63,3 +63,5 @@ Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/m
 
 linked list stuff - https://fgiesen.wordpress.com/2010/09/27/data-structures-and-invariants/  
 cycle detection - https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_tortoise_and_hare  
+
+animation stuff - https://www.youtube.com/watch?v=KPoeNZZ6H4s  
