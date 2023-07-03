@@ -25,7 +25,7 @@ https://github.com/Microsoft/DirectXTK/wiki/Getting-Started - good for examples 
 [HLSL reference](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference)  
 
 ### TEXELS & PIXELS ARE NOT THE SAME!
-(for correctly mapping a texture without edge bleed)
+(for correctly mapping a texture without edge bleed)  
 https://learn.microsoft.com/en-us/windows/win32/direct3d9/texture-coordinates
 https://learn.microsoft.com/en-us/windows/win32/direct3d9/directly-mapping-texels-to-pixels
 
