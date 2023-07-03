@@ -24,6 +24,10 @@ https://github.com/Microsoft/DirectXTK/wiki/Getting-Started - good for examples 
 [Shader examples](https://github.com/Microsoft/DirectXTK/tree/main/Src/Shaders)  
 [HLSL reference](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference)  
 
+### Learning about UV mapping / Texels
+https://learn.microsoft.com/en-us/windows/win32/direct3d9/texture-coordinates
+https://learn.microsoft.com/en-us/windows/win32/direct3d9/directly-mapping-texels-to-pixels
+
 ## audio programming
 [Lessons Learned from a Decade of Audio Programming](https://www.youtube.com/watch?v=Vjm--AqG04Y) is a banger  
 
