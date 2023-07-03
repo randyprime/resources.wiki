@@ -24,7 +24,7 @@ https://github.com/Microsoft/DirectXTK/wiki/Getting-Started - good for examples 
 [Shader examples](https://github.com/Microsoft/DirectXTK/tree/main/Src/Shaders)  
 [HLSL reference](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference)  
 
-### Learning about UV mapping / Texels
+### TEXELS & PIXELS ARE NOT THE SAME!
 https://learn.microsoft.com/en-us/windows/win32/direct3d9/texture-coordinates
 https://learn.microsoft.com/en-us/windows/win32/direct3d9/directly-mapping-texels-to-pixels
 
