@@ -23,6 +23,8 @@ https://graphicsprogramming.github.io/learnd3d11/ (might find something useful i
 https://github.com/Microsoft/DirectXTK/wiki/Getting-Started - good for examples on the more advanced stuff (ignore the C++ cringe)  
 [Shader examples](https://github.com/Microsoft/DirectXTK/tree/main/Src/Shaders)  
 [HLSL reference](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference)  
+  
+https://alaingalvan.gitbook.io/a-trip-through-the-graphics-pipeline/
 
 ### TEXELS & PIXELS ARE NOT THE SAME!
 (for correctly mapping a texture without edge bleed)  
