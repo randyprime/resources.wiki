@@ -72,3 +72,7 @@ linked list stuff - https://fgiesen.wordpress.com/2010/09/27/data-structures-and
 cycle detection - https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_tortoise_and_hare  
 
 animation stuff - https://www.youtube.com/watch?v=KPoeNZZ6H4s  
+
+https://github.com/Angelo1211/HybridRenderingEngine#references  
+[Parallel Computer Architecture and Programming](http://15418.courses.cs.cmu.edu/tsinghua2017/home  )  
+[doom 2016 graphics study](https://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/)  
