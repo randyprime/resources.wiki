@@ -26,10 +26,12 @@ https://github.com/Microsoft/DirectXTK/wiki/Getting-Started - good for examples 
   
 https://alaingalvan.gitbook.io/a-trip-through-the-graphics-pipeline/
 
-### TEXELS & PIXELS ARE NOT THE SAME!
 (for correctly mapping a texture without edge bleed)  
 https://learn.microsoft.com/en-us/windows/win32/direct3d9/texture-coordinates
 https://learn.microsoft.com/en-us/windows/win32/direct3d9/directly-mapping-texels-to-pixels
+
+### lighting
+[A better point light attenuation function](https://lisyarus.github.io/blog/graphics/2022/07/30/point-light-attenuation.html)  
 
 ## audio programming
 [Lessons Learned from a Decade of Audio Programming](https://www.youtube.com/watch?v=Vjm--AqG04Y) is a banger  
