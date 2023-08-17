@@ -68,6 +68,8 @@ Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/m
 [Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
 
 ## networking shit
+  
+(unread and unsorted)  
 https://gafferongames.com/post/integration_basics/  
 https://gafferongames.com/post/fix_your_timestep/  
 https://gafferongames.com/post/physics_in_3d/  
