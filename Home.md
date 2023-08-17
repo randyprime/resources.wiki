@@ -75,11 +75,16 @@ https://gafferongames.com/post/virtual_connection_over_udp/
 https://gafferongames.com/post/reliability_ordering_and_congestion_avoidance_over_udp/  
 https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/  
 
+## multithreading
+[Introduction to Multithreading](https://guide.handmadehero.org/code/day122)  
+[Interlocked Operations](https://guide.handmadehero.org/code/day123/)  
+[Memory barriers and semaphores](https://guide.handmadehero.org/code/day124/)  
+^ this was enough to get me going with multithreading
+
 ## dump
 most of this is unread and unsorted  
 
-[Introduction to Multithreading](https://guide.handmadehero.org/code/day122)
-
+todo: make a proper linked list  
 linked list stuff - https://fgiesen.wordpress.com/2010/09/27/data-structures-and-invariants/  
 cycle detection - https://en.wikipedia.org/wiki/Cycle_detection#Floyd's_tortoise_and_hare  
 
