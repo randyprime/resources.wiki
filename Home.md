@@ -68,12 +68,17 @@ Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/m
 [Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
 
 ## networking shit
+https://beej.us/guide/bgnet/  
+
 https://gafferongames.com/post/networked_physics_2004/  
 https://gafferongames.com/post/udp_vs_tcp/  
 https://gafferongames.com/post/sending_and_receiving_packets/  
 https://gafferongames.com/post/virtual_connection_over_udp/  
 https://gafferongames.com/post/reliability_ordering_and_congestion_avoidance_over_udp/  
 https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/  
+
+decent hub:  
+https://www.reddit.com/r/gamedev/comments/2hsobr/learning_resources_for_network_programming/  
 
 ## multithreading
 [Introduction to Multithreading](https://guide.handmadehero.org/code/day122)  
