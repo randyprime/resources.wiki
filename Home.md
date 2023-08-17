@@ -67,6 +67,18 @@ Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/m
 [The Way to Jai](https://github.com/Ivo-Balbaert/The_Way_to_Jai) - great starting point  
 [Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
 
+## networking shit
+https://gafferongames.com/post/integration_basics/  
+https://gafferongames.com/post/fix_your_timestep/  
+https://gafferongames.com/post/physics_in_3d/  
+https://gafferongames.com/post/networked_physics_2004/  
+https://gafferongames.com/post/introduction_to_networked_physics/  
+https://gafferongames.com/post/deterministic_lockstep/  
+https://gafferongames.com/post/snapshot_interpolation/  
+https://gafferongames.com/post/snapshot_compression/  
+https://gafferongames.com/post/state_synchronization/  
+https://gafferongames.com/post/networked_physics_in_virtual_reality/  
+
 ## dump
 [Introduction to Multithreading](https://guide.handmadehero.org/code/day122)
 
