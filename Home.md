@@ -1,16 +1,18 @@
-A collection of resources/tools I've come across over the years to aid in building games from scratch.
-Suggestions are very much appreciated! (just open an issue)
+A collection of resources/tools I've come across over the years to aid in building games from scratch.  
+If you've got resources you'd like to share, **please open an issue and dump them in there!**  
 
 If you ever want to find something specific that isn't here, this is usually the first place I search - [Handmade hero episode guide](https://hero.handmade.network/episode/code)  
 If you can't find it there, you could open up a help thread on the [Handmade Network Discord](https://handmade.network/)  
 
----
+Don't forget to keep it simple ;)
 
-Keep it simple ;)
+## misc
 
-## Misc
-[Sokol](https://github.com/floooh/sokol) for a very simple and effective foundation (platform, input, sound, etc)  
+[Sokol](https://github.com/floooh/sokol) for an easy and solid foundation (platform, input, sound, etc)  
+
 https://easings.net/ - easing functions cheat sheet  
+
+https://gafferongames.com/#posts - lots of goodies in here  
 
 ## graphics programming
 https://learnopengl.com/ - especially for the coordinate systems / transformation matrix explanations  
@@ -47,7 +49,6 @@ Ryan deserves his own section because he's an absolute unit of a man who has tau
 [His Substack](https://www.rfleury.com/) is a gold-mine.  
 [UI Series](https://www.rfleury.com/p/ui-series-table-of-contents)  
 [Confronting combinatorics](https://www.rfleury.com/i/54162175/confronting-combinatorics) - flags vs switches  
-[Immediate mode texture API](https://www.rfleury.com/i/112467756/caching)  
 
 ## Memory Management
 A nice video clip to intro to the overall issue: https://hero.handmade.network/episode/code/day626/#4408  
@@ -55,7 +56,6 @@ A nice video clip to intro to the overall issue: https://hero.handmade.network/e
 [Untangling Lifetimes: The Arena Allocator](https://www.rfleury.com/p/untangling-lifetimes-the-arena-allocator)  
 [@](https://www.rfleury.com/i/70173682/arena-parameterization) good example of how arenas can be passed as parameters  
 [@](https://www.rfleury.com/i/70173682/composition-with-more-complex-allocators) great example of a growable entity allocator with a free list  
-[@](https://www.rfleury.com/i/70173682/frame-arenas) double buffer the frame arena  
 [@](https://www.rfleury.com/i/70173682/per-thread-scratch-arenas) per-thread scratch arenas  
 
 > "Learning how to work with arenas entirely revolutionized my experience with writing code in C. I almost never think about memory management, these days—it is not particularly more cumbersome than writing in a garbage-collected scripting language. Unlike such a language, however, I know where my memory is coming from, and when it’ll be “released”, and what that even means." - rjf
@@ -68,20 +68,11 @@ Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/m
 [Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
 
 ## networking shit
-  
-(unread and unsorted)  
-https://gafferongames.com/post/integration_basics/  
-https://gafferongames.com/post/fix_your_timestep/  
-https://gafferongames.com/post/physics_in_3d/  
-https://gafferongames.com/post/networked_physics_2004/  
-https://gafferongames.com/post/introduction_to_networked_physics/  
-https://gafferongames.com/post/deterministic_lockstep/  
-https://gafferongames.com/post/snapshot_interpolation/  
-https://gafferongames.com/post/snapshot_compression/  
-https://gafferongames.com/post/state_synchronization/  
-https://gafferongames.com/post/networked_physics_in_virtual_reality/  
+
 
 ## dump
+most of this is unread and unsorted  
+
 [Introduction to Multithreading](https://guide.handmadehero.org/code/day122)
 
 linked list stuff - https://fgiesen.wordpress.com/2010/09/27/data-structures-and-invariants/  
@@ -92,3 +83,12 @@ animation stuff - https://www.youtube.com/watch?v=KPoeNZZ6H4s
 https://github.com/Angelo1211/HybridRenderingEngine#references  
 [Parallel Computer Architecture and Programming](http://15418.courses.cs.cmu.edu/tsinghua2017/home  )  
 [doom 2016 graphics study](https://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/)  
+  
+
+
+https://gafferongames.com/post/introduction_to_networked_physics/  
+https://gafferongames.com/post/deterministic_lockstep/  
+https://gafferongames.com/post/snapshot_interpolation/  
+https://gafferongames.com/post/snapshot_compression/  
+https://gafferongames.com/post/state_synchronization/  
+https://gafferongames.com/post/networked_physics_in_virtual_reality/  
