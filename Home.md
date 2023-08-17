@@ -77,8 +77,7 @@ https://gafferongames.com/post/virtual_connection_over_udp/
 https://gafferongames.com/post/reliability_ordering_and_congestion_avoidance_over_udp/  
 https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/  
 
-decent hub:  
-https://www.reddit.com/r/gamedev/comments/2hsobr/learning_resources_for_network_programming/  
+a very overwhelming list - https://github.com/ThusSpokeNomad/GameNetworkingResources  
 
 ## multithreading
 [Introduction to Multithreading](https://guide.handmadehero.org/code/day122)  
