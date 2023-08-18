@@ -68,16 +68,8 @@ Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/m
 [Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
 
 ## networking shit
-https://beej.us/guide/bgnet/  
-
-https://gafferongames.com/post/networked_physics_2004/  
-https://gafferongames.com/post/udp_vs_tcp/  
-https://gafferongames.com/post/sending_and_receiving_packets/  
-https://gafferongames.com/post/virtual_connection_over_udp/  
-https://gafferongames.com/post/reliability_ordering_and_congestion_avoidance_over_udp/  
-https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/  
-
-a very overwhelming list - https://github.com/ThusSpokeNomad/GameNetworkingResources  
+high level overview - https://pvigier.github.io/2019/09/08/beginner-guide-game-networking.html  
+GOATED RESOURCE - https://beej.us/guide/bgnet/  
 
 ## multithreading
 [Introduction to Multithreading](https://guide.handmadehero.org/code/day122)  
@@ -99,6 +91,12 @@ https://github.com/Angelo1211/HybridRenderingEngine#references
 [doom 2016 graphics study](https://www.adriancourreges.com/blog/2016/09/09/doom-2016-graphics-study/)  
   
 
+https://gafferongames.com/post/networked_physics_2004/  
+https://gafferongames.com/post/udp_vs_tcp/  
+https://gafferongames.com/post/sending_and_receiving_packets/  
+https://gafferongames.com/post/virtual_connection_over_udp/  
+https://gafferongames.com/post/reliability_ordering_and_congestion_avoidance_over_udp/  
+https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/  
 
 https://gafferongames.com/post/introduction_to_networked_physics/  
 https://gafferongames.com/post/deterministic_lockstep/  
