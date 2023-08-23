@@ -15,7 +15,13 @@ https://easings.net/ - easing functions cheat sheet
 https://gafferongames.com/#posts - lots of goodies in here  
 
 ## graphics programming
+If I were starting out, I'd just use [Sokol](https://github.com/floooh/sokol) with [sokol-gp](https://github.com/edubart/sokol_gp) instead of worrying about learning graphics programming straight away.  
+
+When ready though...  
+
 https://learnopengl.com/ - especially for the coordinate systems / transformation matrix explanations  
+
+I just use d3d11 since I'm only targeting Windows on Steam since that's around ~98% of users. It simplifies things greatly. One target.  
 
 d3d11 specific:  
 http://www.directxtutorial.com/Lesson.aspx?lessonid=11-4-1 (solid fundamentals)  
@@ -26,7 +32,7 @@ https://github.com/Microsoft/DirectXTK/wiki/Getting-Started - good for examples 
 [Shader examples](https://github.com/Microsoft/DirectXTK/tree/main/Src/Shaders)  
 [HLSL reference](https://learn.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-reference)  
   
-https://alaingalvan.gitbook.io/a-trip-through-the-graphics-pipeline/
+some fun - https://alaingalvan.gitbook.io/a-trip-through-the-graphics-pipeline/  
 
 (for correctly mapping a texture without edge bleed)  
 https://learn.microsoft.com/en-us/windows/win32/direct3d9/texture-coordinates
