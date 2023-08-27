@@ -110,3 +110,7 @@ https://gafferongames.com/post/snapshot_interpolation/
 https://gafferongames.com/post/snapshot_compression/  
 https://gafferongames.com/post/state_synchronization/  
 https://gafferongames.com/post/networked_physics_in_virtual_reality/  
+
+casey GJK:  
+https://www.youtube.com/watch?v=SDS5gLSiLg0&t=2685s  
+https://www.youtube.com/watch?v=Qupqu1xe7Io  
