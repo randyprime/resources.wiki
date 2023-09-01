@@ -52,6 +52,8 @@ implementation is in the following days [here](https://guide.handmadehero.org/co
 
 https://tek256.com/posts/game-audio/ - decent overview of some of the terms wrt game dev  
 
+[low pass filter](https://dobrian.github.io/cmp/topics/filters/lowpassfilter.html)  
+
 ## Ryan Fleury
 Ryan deserves his own section because he's an absolute unit of a man who has taught me many invaluable lessons over the years (and still continues to).  
 [His Substack](https://www.rfleury.com/) is a gold-mine.  
