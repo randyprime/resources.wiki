@@ -77,7 +77,10 @@ Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/m
 
 ## networking shit
 high level overview - https://pvigier.github.io/2019/09/08/beginner-guide-game-networking.html  
-GOATED RESOURCE - https://beej.us/guide/bgnet/  
+
+Don't bang your head against a wall trying to get around [NAT](https://tailscale.com/blog/how-nat-traversal-works/) from scratch, bang your head against a wall while using the [SteamAPI](https://partner.steamgames.com/doc/sdk/api) instead.  
+
+great resource for learning socket fundamentals from scratch - https://beej.us/guide/bgnet/  
 
 ## multithreading
 [Introduction to Multithreading](https://guide.handmadehero.org/code/day122)  
