@@ -14,6 +14,8 @@ https://easings.net/ - easing functions cheat sheet
 
 https://gafferongames.com/#posts - lots of goodies in here  
 
+[John Carmack on Functional Programming](http://sevangelatos.com/john-carmack-on/)  
+
 ## graphics programming
 If I were starting out, I'd just use [Sokol](https://github.com/floooh/sokol) with [sokol-gp](https://github.com/edubart/sokol_gp) instead of worrying about learning graphics programming straight away.  
 
