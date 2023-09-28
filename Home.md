@@ -74,8 +74,30 @@ Solid written overview - https://www.gingerbill.org/article/2019/02/01/memory-al
 Solid implementation walk-thru - https://www.gingerbill.org/article/2019/02/08/memory-allocation-strategies-002/  
 
 ## Jai Programming
+If you're in the beta, first just read the `how_to`  
+
+then...  
+
 [The Way to Jai](https://github.com/Ivo-Balbaert/The_Way_to_Jai) - great starting point  
 [Jai Community Wiki](https://github.com/Jai-Community/Jai-Community-Library/wiki) - a great reference once finished with the `how_to`'s (and for finding stuff that isn't yet doucmented in them)  
+
+### Jon Nuggets
+valuable comments extracted from various places throughout the Jai codebase  
+
+on simply parsing a custom text file, found in `"jai\modules\Text_File_Handler\examples\example.jai"`
+```
+Here, we parse each line of the file. Many programmers in the modern day seem to be afraid
+of parsing and fall back on huge libraries that don't even really solve the problem, and
+end up giving them a bunch of extra work to do anyway, and that extra work may insidiously
+worm its way throughout the program, increasing complexity of the program and reducing its
+reliability. (See the typical large program that loads JSON files for an example of this).
+
+In a modern programming language with powerful semantics and reasonable strings and good
+compile-time and run-time checking, parsing simple things is pretty easy. It's much nicer
+(and leads to more-solid programs) to do this than to try to load some generic uber-format
+everywhere. Many people wearing Computer Science University hats will tell you this is
+exactly backward, but they are exactly backward.
+```
 
 ## networking shit
 high level overview - https://pvigier.github.io/2019/09/08/beginner-guide-game-networking.html  
