@@ -1,3 +1,8 @@
+This is now maintained on my site: https://blog.randy.gg
+
+---
+(keeping this old version for posterity)
+
 A collection of resources/tools I've come across over the years to aid in building games from scratch.  
 If you've got resources you'd like to share, **please open an issue and dump them in there!**  
 
