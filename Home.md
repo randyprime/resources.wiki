@@ -1,4 +1,6 @@
-This is now maintained on my site: https://blog.randy.gg
+**This is now maintained on my site:** https://blog.randy.gg  
+
+I will no longer be updating it here.  
 
 ---
 (keeping this old version for posterity)
