@@ -55,8 +55,9 @@ https://tek256.com/posts/game-audio/ - decent overview of some of the terms wrt 
 [low pass filter](https://dobrian.github.io/cmp/topics/filters/lowpassfilter.html)  
 
 ## Ryan Fleury
-Ryan deserves his own section because he's an absolute unit of a man who has taught me many invaluable lessons over the years (and still continues to).  
-[His Substack](https://www.rfleury.com/) is a gold-mine.  
+Ryan deserves his own section because he's an absolute unit of a man.  
+
+[His Substack](https://www.rfleury.com/) is a gold-mine. If you become a member, his community discord is a great place to ask questions and get sensible answers  
 [UI Series](https://www.rfleury.com/p/ui-series-table-of-contents)  
 [Confronting combinatorics](https://www.rfleury.com/i/54162175/confronting-combinatorics) - flags vs switches  
 
