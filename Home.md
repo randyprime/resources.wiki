@@ -1,4 +1,4 @@
-**This is now maintained on my site:** https://blog.randy.gg/res  
+**This is now maintained on my site:** https://randy.gg/res  
 
 I will no longer be updating it here.  
 
